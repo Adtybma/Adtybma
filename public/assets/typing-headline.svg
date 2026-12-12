@@ -1,0 +1,64 @@
+<svg width="920" height="58" viewBox="0 0 920 58" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="barBorder" x1="0" y1="0" x2="920" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.7" />
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.7" />
+    </linearGradient>
+
+    <clipPath id="clip1">
+      <rect x="48" y="0" width="0" height="58">
+        <animate attributeName="width" values="0;640;640;0;0;0;0;0;0" keyTimes="0;0.12;0.22;0.25;0.50;0.75;0.88;0.99;1" dur="16s" calcMode="linear" repeatCount="indefinite" />
+      </rect>
+    </clipPath>
+    <clipPath id="clip2">
+      <rect x="48" y="0" width="0" height="58">
+        <animate attributeName="width" values="0;0;0;670;670;0;0;0;0" keyTimes="0;0.25;0.26;0.38;0.47;0.50;0.75;0.99;1" dur="16s" calcMode="linear" repeatCount="indefinite" />
+      </rect>
+    </clipPath>
+    <clipPath id="clip3">
+      <rect x="48" y="0" width="0" height="58">
+        <animate attributeName="width" values="0;0;0;0;0;645;645;0;0" keyTimes="0;0.25;0.50;0.51;0.52;0.63;0.72;0.75;1" dur="16s" calcMode="linear" repeatCount="indefinite" />
+      </rect>
+    </clipPath>
+    <clipPath id="clip4">
+      <rect x="48" y="0" width="0" height="58">
+        <animate attributeName="width" values="0;0;0;0;0;0;705;705;0" keyTimes="0;0.25;0.50;0.75;0.76;0.77;0.88;0.97;1" dur="16s" calcMode="linear" repeatCount="indefinite" />
+      </rect>
+    </clipPath>
+  </defs>
+
+  <rect x="1.5" y="1.5" width="917" height="55" rx="12" fill="#070B19" stroke="url(#barBorder)" stroke-width="1.2" />
+
+  <path d="M22 22 L30 29 L22 36" stroke="#22D3EE" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+
+  <g clip-path="url(#clip1)">
+    <text x="48" y="34" fill="#E0F2FE" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="500" letter-spacing="0.4">
+      IT Operations &amp; Network Infrastructure · High-Availability Systems
+    </text>
+  </g>
+
+  <g clip-path="url(#clip2)">
+    <text x="48" y="34" fill="#C4B5FD" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="500" letter-spacing="0.4">
+      Cloud Computing &amp; Applied AI · Scalable Modern Software Development
+    </text>
+  </g>
+
+  <g clip-path="url(#clip3)">
+    <text x="48" y="34" fill="#7DD3FC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="500" letter-spacing="0.4">
+      Technology Operations at National &amp; International Sporting Events
+    </text>
+  </g>
+
+  <g clip-path="url(#clip4)">
+    <text x="48" y="34" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="500" letter-spacing="0.4">
+      Building Technology · Connecting Innovation · Solving Real-World Problems
+    </text>
+  </g>
+
+  <!-- Cursor tracking the active typing edge -->
+  <rect x="48" y="19" width="3" height="20" rx="1.5" fill="#22D3EE">
+    <animate attributeName="x" values="48;688;688;48;48;718;718;48;48;693;693;48;48;753;753;48" keyTimes="0;0.12;0.22;0.25;0.26;0.38;0.47;0.50;0.52;0.63;0.72;0.75;0.77;0.88;0.97;1" dur="16s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="1;0;1" dur="0.75s" repeatCount="indefinite" />
+  </rect>
+</svg>

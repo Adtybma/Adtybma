@@ -1,0 +1,160 @@
+<svg width="1200" height="360" viewBox="0 0 1200 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Deep Navy Canvas Gradient -->
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050814" />
+      <stop offset="52%" stop-color="#080F24" />
+      <stop offset="100%" stop-color="#0C0A24" />
+    </linearGradient>
+
+    <!-- Primary Accent Gradient (Electric Blue -> Cyan -> Neon Purple) -->
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2563EB" />
+      <stop offset="50%" stop-color="#22D3EE" />
+      <stop offset="100%" stop-color="#A855F7" />
+    </linearGradient>
+
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E3A8A" stop-opacity="0.7" />
+      <stop offset="45%" stop-color="#22D3EE" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0.7" />
+    </linearGradient>
+
+    <linearGradient id="titleGrad" x1="64" y1="120" x2="680" y2="185" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC" />
+      <stop offset="72%" stop-color="#E0F2FE" />
+      <stop offset="100%" stop-color="#BAE6FD" />
+    </linearGradient>
+
+    <radialGradient id="blueGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(220 90) rotate(25) scale(380 220)">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="purpleGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(990 180) rotate(-15) scale(340 240)">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="cyanGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(920 175) scale(170)">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0" />
+    </radialGradient>
+
+    <pattern id="techGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="0.7" stroke-opacity="0.55" />
+    </pattern>
+
+    <clipPath id="bannerClip">
+      <rect x="2" y="2" width="1196" height="356" rx="18" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#bannerClip)">
+    <!-- Base Deep Navy Surface -->
+    <rect width="1200" height="360" fill="url(#bgGrad)" />
+    <rect width="1200" height="360" fill="url(#techGrid)" />
+
+    <!-- Ambient Glows -->
+    <rect width="1200" height="360" fill="url(#blueGlow)" />
+    <rect width="1200" height="360" fill="url(#purpleGlow)" />
+    <rect width="1200" height="360" fill="url(#cyanGlow)" />
+
+    <!-- Subtle Perspective Diagonal Beams + Animated Light Sweep -->
+    <line x1="680" y1="0" x2="1040" y2="360" stroke="#22D3EE" stroke-opacity="0.11" stroke-width="1" />
+    <line x1="760" y1="0" x2="1120" y2="360" stroke="#A855F7" stroke-opacity="0.11" stroke-width="1" />
+    <line x1="0" y1="302" x2="1200" y2="302" stroke="#1E293B" stroke-opacity="0.85" stroke-width="1" />
+    <rect x="-240" y="301" width="240" height="2" fill="url(#accentGrad)" opacity="0.8">
+      <animate attributeName="x" values="-240;1200" dur="5.5s" repeatCount="indefinite" />
+    </rect>
+
+    <!-- Right-Side Architectural Orbital & Network Topology Visual -->
+    <g transform="translate(955, 175)">
+      <!-- Outer Dashed Orbital Ring -->
+      <circle r="118" stroke="#38BDF8" stroke-opacity="0.25" stroke-width="1.1" stroke-dasharray="6 8">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="32s" repeatCount="indefinite" />
+      </circle>
+
+      <!-- Mid Neon Purple Ring -->
+      <circle r="86" stroke="#A855F7" stroke-opacity="0.38" stroke-width="1.3" stroke-dasharray="28 14 6 14">
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="20s" repeatCount="indefinite" />
+      </circle>
+
+      <!-- Inner Cyan Ring -->
+      <circle r="54" stroke="#22D3EE" stroke-opacity="0.5" stroke-width="1.2" stroke-dasharray="14 6">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="14s" repeatCount="indefinite" />
+      </circle>
+
+      <!-- Isometric Hexagon Core -->
+      <polygon points="0,-34 29,-17 29,17 0,34 -29,17 -29,-17" fill="#0B132B" fill-opacity="0.88" stroke="url(#accentGrad)" stroke-width="1.6" />
+      <polygon points="0,-19 16,-9 16,9 0,19 -16,9 -16,-9" fill="none" stroke="#38BDF8" stroke-opacity="0.65" stroke-width="1" />
+
+      <!-- Core Pulse Node -->
+      <circle cx="0" cy="0" r="5" fill="#22D3EE">
+        <animate attributeName="r" values="4.5;7;4.5" dur="2.4s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0.7;1;0.7" dur="2.4s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="0" cy="0" r="10" fill="none" stroke="#22D3EE" stroke-width="1">
+        <animate attributeName="r" values="6;22" dur="2.4s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0.6;0" dur="2.4s" repeatCount="indefinite" />
+      </circle>
+
+      <!-- Network Nodes & Animated Signal Links -->
+      <line x1="-118" y1="0" x2="-54" y2="0" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1" />
+      <line x1="54" y1="0" x2="118" y2="0" stroke="#A855F7" stroke-opacity="0.35" stroke-width="1" />
+      <line x1="0" y1="-118" x2="0" y2="-54" stroke="#22D3EE" stroke-opacity="0.35" stroke-width="1" />
+      <line x1="0" y1="54" x2="0" y2="118" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1" />
+
+      <!-- Satellite Nodes -->
+      <circle cx="-118" cy="0" r="4" fill="#38BDF8">
+        <animate attributeName="opacity" values="0.5;1;0.5" dur="2.2s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="118" cy="0" r="4" fill="#A855F7">
+        <animate attributeName="opacity" values="1;0.5;1" dur="2.2s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="0" cy="-118" r="4" fill="#22D3EE">
+        <animate attributeName="opacity" values="0.6;1;0.6" dur="2.6s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="0" cy="118" r="4" fill="#38BDF8">
+        <animate attributeName="opacity" values="1;0.6;1" dur="2.6s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="83" cy="-83" r="3.5" fill="#22D3EE" fill-opacity="0.85" />
+      <circle cx="-83" cy="83" r="3.5" fill="#A855F7" fill-opacity="0.85" />
+
+      <!-- Monogram Inside Core -->
+      <text x="0" y="-44" text-anchor="middle" fill="#7DD3FC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="2.2">CLOUD · AI · OPS</text>
+    </g>
+
+    <!-- Left-Aligned Editorial Identity Lockup -->
+    <g transform="translate(64, 72)">
+      <!-- Minimal Top Accent Line & Handle -->
+      <rect x="0" y="6" width="28" height="2.5" rx="1.25" fill="url(#accentGrad)" />
+      <text x="40" y="11" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="3.2">TECHNOLOGY &amp; DIGITAL INNOVATION</text>
+
+      <!-- Main Display Name -->
+      <text x="0" y="84" fill="url(#titleGrad)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="64" font-weight="800" letter-spacing="4">ADTYBMA</text>
+
+      <!-- Gradient Accent Rule -->
+      <rect x="0" y="102" width="320" height="3" rx="1.5" fill="url(#accentGrad)" />
+
+      <!-- Mandatory Professional Headline -->
+      <text x="0" y="142" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="600" letter-spacing="0.6">
+        IT Operations <tspan fill="#22D3EE" dx="8" dy="0">|</tspan><tspan dx="8"> Cloud Computing </tspan><tspan fill="#A855F7" dx="8">|</tspan><tspan dx="8"> AI </tspan><tspan fill="#38BDF8" dx="8">|</tspan><tspan dx="8"> Technology</tspan>
+      </text>
+
+      <!-- Concise Positioning Statement -->
+      <text x="0" y="178" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="0.3">
+        Building Technology. Connecting Innovation. Solving Real-World Problems.
+      </text>
+    </g>
+
+    <!-- Bottom Architectural Metadata Rail -->
+    <g transform="translate(64, 332)">
+      <text x="0" y="0" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="1.6">INFRASTRUCTURE · NETWORK SYSTEMS · CLOUD · APPLIED AI · SOFTWARE DEVELOPMENT</text>
+      <text x="1072" y="0" text-anchor="end" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="1.6">GITHUB.COM/ADTYBMA</text>
+    </g>
+  </g>
+
+  <!-- Precision Outer Hairline Border -->
+  <rect x="2" y="2" width="1196" height="356" rx="18" stroke="url(#borderGrad)" stroke-width="1.5" />
+</svg>

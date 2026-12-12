@@ -1,0 +1,31 @@
+<svg width="580" height="220" viewBox="0 0 580 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="c1Bg" x1="0" y1="0" x2="580" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070C1D" />
+      <stop offset="100%" stop-color="#0D1530" />
+    </linearGradient>
+    <linearGradient id="c1Border" x1="0" y1="0" x2="580" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.45" />
+    </linearGradient>
+    <linearGradient id="c1Bar" x1="0" y1="0" x2="580" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563EB" />
+      <stop offset="100%" stop-color="#22D3EE" />
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="578" height="218" rx="14" fill="url(#c1Bg)" stroke="url(#c1Border)" stroke-width="1.2" />
+  <rect x="1" y="1" width="578" height="3.5" rx="1.75" fill="url(#c1Bar)" />
+  <circle cx="520" cy="48" r="24" fill="#2563EB" fill-opacity="0.14" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1" />
+  <circle cx="520" cy="48" r="10" stroke="#22D3EE" stroke-width="1.6" />
+  <ellipse cx="520" cy="48" rx="4.5" ry="10" stroke="#22D3EE" stroke-width="1.3" />
+  <line x1="510" y1="48" x2="530" y2="48" stroke="#22D3EE" stroke-width="1.3" />
+
+  <text x="28" y="42" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="1.6">PERSONAL PLATFORM · TYPESCRIPT</text>
+  <text x="28" y="80" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="25" font-weight="700">Aditya Portfolio</text>
+  <text x="28" y="114" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14">Official personal portfolio website showcasing IT Operations,</text>
+  <text x="28" y="136" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14">Cloud, Network Infrastructure, AI, and ZNTH initiatives.</text>
+
+  <line x1="28" y1="168" x2="552" y2="168" stroke="#1E293B" stroke-width="1" />
+  <text x="28" y="194" fill="#7DD3FC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="500">github.com/Adtybma/Adtybma.github.io</text>
+  <text x="552" y="194" text-anchor="end" fill="#22D3EE" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="600">View Repository →</text>
+</svg>
